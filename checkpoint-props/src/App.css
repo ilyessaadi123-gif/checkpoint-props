@@ -1,0 +1,40 @@
+.card{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  border: 1px,solid gray;
+  border-radius: 20px;
+}
+.card img{
+  width:300px;
+  height: 500px;
+  object-fit:cover;
+}
+.info{
+  padding:5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.info p:first-child{
+  font-size: 20px;
+  font-weight: 800
+}
+.info p:nth-child(2){
+  font-size:16px;
+  color: blue;
+}
+.info p:nth-child(3){
+  font-size: 22px;
+  color: blue;
+}
+.info p:nth-child(4),.info p:nth-child(5){
+  font-size: 16;
+  color: green
+}
+.app{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+}
